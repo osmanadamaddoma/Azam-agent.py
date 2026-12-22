@@ -4,3 +4,4 @@ pypdf
 openai
 python-dotenv
 sentence-transformers
+faster-whisper
