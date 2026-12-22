@@ -1,0 +1,8 @@
+.env
+chroma_db/
+data/lectures/*.pdf
+data/videos/*.mp4
+data/videos/*.mkv
+data/videos/*.webm
+__pycache__/
+*.pyc
