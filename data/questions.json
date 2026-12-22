@@ -1,0 +1,12 @@
+[
+  {
+    "question": "Which data structure uses LIFO?",
+    "choices": "A) Queue B) Stack C) Tree D) Graph",
+    "answer": "B"
+  },
+  {
+    "question": "What is the time complexity of binary search?",
+    "choices": "A) O(n) B) O(n^2) C) O(log n) D) O(1)",
+    "answer": "C"
+  }
+]
