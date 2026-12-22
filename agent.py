@@ -7,7 +7,7 @@ from sentence_transformers import SentenceTransformer
 load_dotenv()
 llm = OpenAI()
 embedder = SentenceTransformer("all-MiniLM-L6-v2")
-collection = chromadb.PersistentClient(path="chroma_db").get_collection("lectures")
+collection = chromadb.PersistentClient(path="chroma_db").get_or_create_collection("lectures")
 
 def retrieve(question, k=3):
     vector = embedder.encode(question).tolist()
